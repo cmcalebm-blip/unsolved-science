@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-03T07:57:32Z",
+  "window_hours": 48,
+  "categories": [
+    "cs.DS",
+    "cs.LO",
+    "math.CO",
+    "quant-ph",
+    "q-bio.QM",
+    "cond-mat.mtrl-sci"
+  ],
+  "model": "offline-heuristic",
+  "max_candidates": 10,
+  "stats": {
+    "fetched": 100,
+    "signal_matched": 41,
+    "extracted": 25,
+    "deduplicated": 0,
+    "staged": 10
+  },
+  "candidates": [
+    {
+      "paper_id": "2612.03886",
+      "title": "Report-and-Run: A Simple Optimal Algorithm for All-Pairs Shortest Paths in Sparse Graphs",
+      "authors": [
+        "Ken-ichi Kawarabayashi",
+        "Yu Kohara"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "This matches the $Ω(n^2)$ output-size lower bound and gives the first optimal algorithm for sparse APSP in the comparison-addition model.",
+      "implicit_invariant": "The stated bound, algorithm, worst-case, lower bound guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.03886",
+      "primary_category": "cs.DS",
+      "published": "2026-12-02T14:13:00Z",
+      "signal_score": 0.88,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3213
+    },
+    {
+      "paper_id": "2612.03930",
+      "title": "On Anti-Collusion Codes with Partial Traceability for Multimedia Fingerprinting",
+      "authors": [
+        "Hongna Yang",
+        "Yujie Gu",
+        "Yiwei Zhang",
+        "Henk D. L. Hollmann",
+        "Grigory Kabatiansky"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "Furthermore, we establish lower and upper bounds for $q$-ary PACCs of fixed length $n$ and sufficiently large $q$, which yield the optimal asymptotic code rate of PACCs in certain parameter regimes.",
+      "implicit_invariant": "The claimed bound, algorithm, upper bound, lower bound theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.03930",
+      "primary_category": "cs.IT",
+      "published": "2026-12-02T14:39:49Z",
+      "signal_score": 0.76,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "upper bound",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2449
+    },
+    {
+      "paper_id": "2612.04043",
+      "title": "Ramsey numbers of degenerate graphs: a single-exponential bound",
+      "authors": [
+        "Wen Chen",
+        "Qizhong Lin"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "His proof gives \\(c_d\\leq 2^{2^{O(d)}}\\), while an earlier conjecture of Sudakov predicts that \\(c_d\\leq 2^{O(d)}\\), which would match the known lower bound up to a constant factor in the exponent.",
+      "implicit_invariant": "The claimed bound, conjecture, upper bound, lower bound theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.04043",
+      "primary_category": "math.CO",
+      "published": "2026-12-02T15:48:26Z",
+      "signal_score": 0.76,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "upper bound",
+        "lower bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3032
+    },
+    {
+      "paper_id": "2612.04152",
+      "title": "Regularity Formula for Powers of Edge Ideals",
+      "authors": [
+        "Luis Alfredo Dupont García",
+        "José Martínez-Bernal"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "In particular, it proves the conjectures of Minh and of Minh-Vu (gap-free case), the Banerjee-Beyarslan-Hà upper bound, and the Kumar-Kumar comparison question.",
+      "implicit_invariant": "The claimed bound, conjecture, upper bound, threshold theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.04152",
+      "primary_category": "math.AC",
+      "published": "2026-12-02T16:49:49Z",
+      "signal_score": 0.74,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "upper bound",
+        "threshold"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2
+    },
+    {
+      "paper_id": "2612.03668",
+      "title": "After ETH: Foundations of Subexponential Parameterized Algorithms",
+      "authors": [
+        "Madhumita Kundu",
+        "Fahad Panolan",
+        "Saket Saurabh",
+        "Jie Xue",
+        "Meirav Zehavi"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "If these bounds hold, which problems previously thought to require exponential time admit substantially faster algorithms, and which lower bounds survive under other assumptions?",
+      "implicit_invariant": "The claimed bound, algorithm, tight, lower bound theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.03668",
+      "primary_category": "cs.DS",
+      "published": "2026-12-02T11:43:01Z",
+      "signal_score": 0.66,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "tight",
+        "lower bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.329
+    },
+    {
+      "paper_id": "2612.03860",
+      "title": "The Hitting Time Asymmetry Index of Graphs",
+      "authors": [
+        "Shunya Tamura",
+        "José Luis Palacios",
+        "Aleksandar Petojević"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "Both conjectures are verified for all non-isomorphic trees of orders $2$ through $15$, with code and exact enumeration results supplied.",
+      "implicit_invariant": "The claimed bound, conjecture, exact theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.03860",
+      "primary_category": "math.CO",
+      "published": "2026-12-02T13:56:15Z",
+      "signal_score": 0.6,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "exact"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2075
+    },
+    {
+      "paper_id": "2612.03583",
+      "title": "A Complete Solution to a Conjecture on Almost Affinely Disjoint and Almost Sparse Families",
+      "authors": [
+        "Talha Arıkan",
+        "Kamil Otal",
+        "Ferruh Özbudak"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We also prove an inequality which contains the known upper bound on the size as a special case.",
+      "implicit_invariant": "The claimed bound, conjecture, upper bound theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.03583",
+      "primary_category": "math.CO",
+      "published": "2026-12-02T10:39:13Z",
+      "signal_score": 0.56,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "upper bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3223
+    },
+    {
+      "paper_id": "2612.03970",
+      "title": "A Proof of the Inverse and Strong Littlewood Conjectures",
+      "authors": [
+        "Abdulaziz E. Alsalem"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We prove the strong and inverse Littlewood conjectures as stated by Green.",
+      "implicit_invariant": "The claimed bound, conjecture theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.03970",
+      "primary_category": "math.NT",
+      "published": "2026-12-02T15:04:16Z",
+      "signal_score": 0.52,
+      "matched_signals": [
+        "bound",
+        "conjecture"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.4
+    },
+    {
+      "paper_id": "2612.03989",
+      "title": "Multiphoton classical shadow tomography in noisy linear-optical networks: Adjoint-tower inversion and coherent crosstalk",
+      "authors": [
+        "Attila Baumann",
+        "Zsolt Kis",
+        "Janos Koltai",
+        "Gabor Vattay"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Direct collision-free click-threshold detection is invertible if and only if M >= n+1, with a kernel of dimension n^2 - 1 at M = n >= 2, a depolarizing collapse at (n, M) = (3, 4), sample efficiency relative to PNR restricted to M = Omega(n^2) with a loss-canceling ratio estimator, and direct inversion bounds for pseudo-PNR optical fan-out.",
+      "implicit_invariant": "The claimed quantum bound, invariant, threshold bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.03989",
+      "primary_category": "quant-ph",
+      "published": "2026-12-02T15:16:59Z",
+      "signal_score": 0.52,
+      "matched_signals": [
+        "bound",
+        "invariant",
+        "threshold"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1617
+    },
+    {
+      "paper_id": "2612.04183",
+      "title": "An improved upper bound for acute sets",
+      "authors": [
+        "Balázs Gerencsér",
+        "Viktor Harangi"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "For $d\\ge4$, the upper bound $2^d-1$ following from Danzer and Grünbaum's 1962 theorem has remained unimproved for over sixty years.",
+      "implicit_invariant": "The claimed bound, upper bound, stability theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.04183",
+      "primary_category": "math.MG",
+      "published": "2026-12-02T17:10:11Z",
+      "signal_score": 0.48,
+      "matched_signals": [
+        "bound",
+        "upper bound",
+        "stability"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.4264
+    }
+  ]
+}
